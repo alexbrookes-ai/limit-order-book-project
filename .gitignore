@@ -1,0 +1,36 @@
+# ── All data & artifacts ──────────────────────────────────────────────────────
+data/
+artifacts/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# ── Data file extensions (belt-and-suspenders) ────────────────────────────────
+*.npy
+*.npz
+*.parquet
+*.csv
+*.gz
+*.zip
+*.data
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Conda / venv ──────────────────────────────────────────────────────────────
+.conda/
+envs/
+
+# ── OS / IDE ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
